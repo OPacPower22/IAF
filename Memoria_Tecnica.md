@@ -991,7 +991,7 @@ Las actividades realizadas comprenden:
 * Incorporación del enlace Instrucción al menú de todas las páginas.
 * Ajuste del menú, que pasa a su forma plegada por debajo de 1180 px para evitar desbordamientos.
 
-Estado: Pendiente de validación.
+Estado: Validado.
 
 Observaciones: La clave es común a todos los miembros. Las palabras de cada grado se siguen solicitando dentro de los recursos, pero quien posea la clave y conocimientos técnicos podría leer los archivos de los tres grados. La carpeta instruccion no figura en el Catálogo de Directorios Autorizados de IAF-ARC-001, por lo que corresponde evaluar su incorporación.
 
