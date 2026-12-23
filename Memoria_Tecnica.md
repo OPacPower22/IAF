@@ -978,3 +978,21 @@ Observaciones: La conexión entre el sitio web, Fraternitas-ERP y la Biblioteca 
 
 ⸻
 
+MT-0041
+Incorporación de la sección Instrucción con acceso reservado
+
+Se incorporó al sitio institucional la sección Instrucción, que reúne dos recursos didácticos desarrollados previamente: El Templo (recorrido tridimensional con narración y evaluación) y La cantera de las palabras (juego sobre el origen de las palabras del taller).
+
+Dado que el repositorio y el sitio son públicos, se determinó no alojar el contenido en forma legible. Los archivos se publican cifrados (AES-256-GCM) y se abren en el navegador con una clave que la Logia entrega a sus miembros. La clave y los archivos originales no se conservan en este repositorio.
+
+Las actividades realizadas comprenden:
+
+* Creación de instruccion.html y de la carpeta instruccion, con la puerta de acceso y los archivos cifrados.
+* Incorporación del enlace Instrucción al menú de todas las páginas.
+* Ajuste del menú, que pasa a su forma plegada por debajo de 1180 px para evitar desbordamientos.
+
+Estado: Pendiente de validación.
+
+Observaciones: La clave es común a todos los miembros. Las palabras de cada grado se siguen solicitando dentro de los recursos, pero quien posea la clave y conocimientos técnicos podría leer los archivos de los tres grados. La carpeta instruccion no figura en el Catálogo de Directorios Autorizados de IAF-ARC-001, por lo que corresponde evaluar su incorporación.
+
+⸻

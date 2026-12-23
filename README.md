@@ -12,6 +12,8 @@ IAF/
 ├── historia.html          Historia de la Logia
 ├── galeria.html            Galería (placeholders, listos para fotos reales)
 ├── biblioteca.html        Landing que enlaza a la Biblioteca Virtual y explica los préstamos internos
+├── instruccion.html       Sección Instrucción (reservada a miembros)
+├── instruccion/            Puerta con clave y archivos cifrados de El Templo y La cantera
 ├── faq.html                  Preguntas frecuentes
 ├── contacto.html           Contacto + formulario "Solicitar Entrevista"
 ├── assets/css/style.css   Hoja de estilos única (paleta institucional MT-0021, responsiva)
@@ -46,6 +48,12 @@ Edita `assets/js/config.js`:
 
 - `ERP_URL`: URL de la web app de Apps Script (proyecto `Fraternitas-ERP-prototipo`). El botón "Acceso Miembros" del menú abre esta URL en una pestaña nueva.
 - `BIBLIOTECA_VIRTUAL_URL`: URL pública del proyecto `20_BIBLIOTECA`. En desarrollo local apunta a la ruta relativa (`../../20_BIBLIOTECA/index.html`); reemplázala por la URL de producción al desplegar cada proyecto por separado.
+
+## Sección Instrucción
+
+Este repositorio es público, así que `instruccion/t/` e `instruccion/c/` solo contienen archivos cifrados (AES-256-GCM). `instruccion/entrar.js` los descifra en el navegador con la clave que entrega la Logia. **Nunca suba aquí la clave ni los archivos originales.**
+
+Los originales están en el repositorio privado del proyecto. Para actualizar el contenido o cambiar la clave se ejecuta allí `publicar/cifrar.py`, que vuelve a generar estas carpetas. Para probarla localmente hace falta el servidor simple: abierta como archivo suelto no funciona.
 
 ## Reemplazar el arte del sello
 
