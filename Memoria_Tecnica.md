@@ -1012,6 +1012,6 @@ Las actividades realizadas comprenden:
 
 Estado: Pendiente de validación.
 
-Observaciones: La ficha de la fundación de la Logia en 1859 se completó con información aportada por la propia Logia: la carta patente original la facultaba hasta el quinto grado, Maestro Perfecto, y en 1860, al cambiar de carta patente y rectificar su regularidad, conservó únicamente los tres primeros grados. Los cinco grados constan también en el libro Masonería de antiguo gremio en Veracruz (Gran Logia Unida Mexicana, 2022).
+Observaciones: La ficha de la fundación de la Logia en 1859 se completó con información aportada por la propia Logia: la carta patente original la facultaba hasta el quinto grado, Maestro Perfecto, y en el mismo año de 1859, al cambiar de carta patente y rectificar su regularidad, conservó únicamente los tres primeros grados. Los cinco grados constan también en el libro Masonería de antiguo gremio en Veracruz (Gran Logia Unida Mexicana, 2022).
 
 ⸻
