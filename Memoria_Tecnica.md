@@ -1012,6 +1012,6 @@ Las actividades realizadas comprenden:
 
 Estado: Pendiente de validación.
 
-Observaciones: La ficha de la fundación de la Logia en 1859 (carta patente del Supremo Consejo del Rito Escocés de Luisiana, con cinco grados) procede del libro Masonería de antiguo gremio en Veracruz, publicado por la Gran Logia Unida Mexicana en 2022. Corresponde cotejarla con el archivo de la Logia.
+Observaciones: La ficha de la fundación de la Logia en 1859 se completó con información aportada por la propia Logia: la carta patente original la facultaba hasta el quinto grado, Maestro Perfecto, y en 1860, al cambiar de carta patente y rectificar su regularidad, conservó únicamente los tres primeros grados. Los cinco grados constan también en el libro Masonería de antiguo gremio en Veracruz (Gran Logia Unida Mexicana, 2022).
 
 ⸻
