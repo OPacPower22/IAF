@@ -996,3 +996,22 @@ Estado: Validado.
 Observaciones: La clave es común a todos los miembros. Las palabras de cada grado se siguen solicitando dentro de los recursos, pero quien posea la clave y conocimientos técnicos podría leer los archivos de los tres grados. La carpeta instruccion no figura en el Catálogo de Directorios Autorizados de IAF-ARC-001, por lo que corresponde evaluar su incorporación.
 
 ⸻
+
+MT-0042
+Incorporación de La ruta de los ritos a la sección Instrucción
+
+Se incorporó a la sección Instrucción un tercer recurso didáctico: La ruta de los ritos, juego sobre la historia de la masonería y sus ritos. Reúne 35 hechos y diez ritos, y señala qué está documentado, qué es leyenda y en qué puntos no coinciden los investigadores.
+
+El contenido se elaboró a partir de obras de Iván Herrera Michel, Josep-Lluís Domènech Gómez, José Antonio Ferrer Benimeli, María Eugenia Vázquez Semadeni, María del Carmen Vázquez Mantecón y otros investigadores, complementadas con obras de consulta general. Cada ficha enlaza sus fuentes.
+
+Las actividades realizadas comprenden:
+
+* Publicación de los archivos cifrados en la carpeta instruccion/r y de su puerta de acceso, con la misma clave de los otros recursos.
+* Incorporación de la tercera tarjeta en instruccion.html y ajuste de la cuadrícula.
+* Actualización de README.md.
+
+Estado: Pendiente de validación.
+
+Observaciones: La ficha de la fundación de la Logia en 1859 (carta patente del Supremo Consejo del Rito Escocés de Luisiana, con cinco grados) procede del libro Masonería de antiguo gremio en Veracruz, publicado por la Gran Logia Unida Mexicana en 2022. Corresponde cotejarla con el archivo de la Logia.
+
+⸻
