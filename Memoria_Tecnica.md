@@ -1010,7 +1010,7 @@ Las actividades realizadas comprenden:
 * Incorporación de la tercera tarjeta en instruccion.html y ajuste de la cuadrícula.
 * Actualización de README.md.
 
-Estado: Pendiente de validación.
+Estado: Validado.
 
 Observaciones: La ficha de la fundación de la Logia en 1859 se completó con información aportada por la propia Logia: la carta patente original la facultaba hasta el quinto grado, Maestro Perfecto, y en el mismo año de 1859, al cambiar de carta patente y rectificar su regularidad, conservó únicamente los tres primeros grados. Los cinco grados constan también en el libro Masonería de antiguo gremio en Veracruz (Gran Logia Unida Mexicana, 2022).
 
@@ -1029,7 +1029,7 @@ Las actividades realizadas comprenden:
 * Incorporación de la cuarta tarjeta en instruccion.html y ajuste de la cuadrícula a dos columnas.
 * Actualización de README.md.
 
-Estado: Pendiente de validación.
+Estado: Validado.
 
 Observaciones: El texto que el usuario escribe en la guía para preparar planchas se guarda únicamente en su dispositivo y no se envía a ningún servidor. La ubicación de las artes liberales en los grados varía según el rito y la liturgia, por lo que el recurso remite a la de la Logia.
 
@@ -1049,7 +1049,7 @@ Las actividades realizadas comprenden:
 * Enlace desde Los tres caminos.
 * Actualización de README.md.
 
-Estado: Pendiente de validación.
+Estado: Validado.
 
 Observaciones: Los ejemplos no tratan de política ni de religión y no describen a ninguna persona ni a ningún hecho de la Logia. La clasificación de las falacias varía según los autores; el recurso sigue los cuatro orígenes que propone la obra de base y divide el cuarto en dos.
 
@@ -1069,7 +1069,7 @@ Las actividades realizadas comprenden:
 * Enlaces desde La ruta de los ritos y El baile de las máscaras.
 * Actualización de README.md.
 
-Estado: Pendiente de validación.
+Estado: Validado.
 
 Observaciones: Albert Pike no dejó una lista propia de veinticinco Landmarks; examinó la de Mackey. El grado de cercanía entre cada Landmark y los documentos antiguos es una lectura elaborada para el recurso y no prueba que uno derive del otro. Los estatutos alemanes no forman parte de los Antiguos Deberes ingleses. El recurso no sustituye la legislación de la Gran Logia. La lista que forma cada usuario se guarda únicamente en su dispositivo.
 
