@@ -67,6 +67,7 @@
       try { const recordar = $("recordar").checked, hex = await deriva($("clave").value); await entra(hex); pon(sessionStorage, hex); if (recordar) pon(localStorage, hex); }
       catch (e) { abriendo = false; $("abrir").disabled = false; avisa(e.message === "clave" ? "La clave no es correcta. Revísela e intente de nuevo." : "No se pudo descargar. Revise su conexión e intente de nuevo."); $("clave").focus(); }
     });
+    if (!abriendo) $("abrir").disabled = false; // nace apagado: antes de cargar esto, enviar recargaría la página
     const g = lee(sessionStorage) || lee(localStorage); if (g && /^[0-9a-f]{64}$/.test(g)) prueba(g); else canal?.postMessage("?");
   });
 })();
