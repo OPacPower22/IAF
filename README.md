@@ -13,7 +13,7 @@ IAF/
 ├── galeria.html            Galería (placeholders, listos para fotos reales)
 ├── biblioteca.html        Landing que enlaza a la Biblioteca Virtual y explica los préstamos internos
 ├── instruccion.html       Sección Instrucción (reservada a miembros)
-├── instruccion/            Puerta con clave y archivos cifrados de El Templo, La cantera y La ruta de los ritos
+├── instruccion/            Puerta con clave y archivos cifrados de El Templo, La cantera, La ruta de los ritos y Los tres caminos
 ├── faq.html                  Preguntas frecuentes
 ├── contacto.html           Contacto + formulario "Solicitar Entrevista"
 ├── assets/css/style.css   Hoja de estilos única (paleta institucional MT-0021, responsiva)

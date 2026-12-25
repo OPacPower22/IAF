@@ -449,7 +449,7 @@ h1,h2,h3,h4{
 .tarjeta-simple p{color:var(--texto-tenue);font-size:.96rem;margin:0;}
 
 /* ---------- Instrucción ---------- */
-.instruccion-pareja{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px;}
+.instruccion-pareja{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;}
 .instruccion-tarjeta{
   display:flex;flex-direction:column;align-items:flex-start;
   background:linear-gradient(160deg,var(--rojo),var(--rojo-oscuro));

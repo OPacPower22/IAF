@@ -1015,3 +1015,22 @@ Estado: Pendiente de validación.
 Observaciones: La ficha de la fundación de la Logia en 1859 se completó con información aportada por la propia Logia: la carta patente original la facultaba hasta el quinto grado, Maestro Perfecto, y en el mismo año de 1859, al cambiar de carta patente y rectificar su regularidad, conservó únicamente los tres primeros grados. Los cinco grados constan también en el libro Masonería de antiguo gremio en Veracruz (Gran Logia Unida Mexicana, 2022).
 
 ⸻
+
+MT-0043
+Incorporación de Los tres caminos a la sección Instrucción
+
+Se incorporó a la sección Instrucción un cuarto recurso didáctico: Los tres caminos, juego sobre el trivium (gramática, lógica y retórica). Reúne 45 retos sobre su historia, sus tres artes y la evidencia actual, ocho casos de la vida diaria y de la logia, un repaso espaciado y una guía para preparar planchas.
+
+El contenido histórico se elaboró a partir del manuscrito Regius, las lecciones de William Preston, la Respuesta a sor Filotea, estudios especializados y obras de consulta general. El contenido actual se apoya en investigaciones publicadas y en avisos de Condusef y Profeco. Las fichas históricas y de investigación enlazan sus fuentes; los ejemplos creados para practicar se identifican como tales.
+
+Las actividades realizadas comprenden:
+
+* Publicación de los archivos cifrados en la carpeta instruccion/v y de su puerta de acceso, con la misma clave de los otros recursos.
+* Incorporación de la cuarta tarjeta en instruccion.html y ajuste de la cuadrícula a dos columnas.
+* Actualización de README.md.
+
+Estado: Pendiente de validación.
+
+Observaciones: El texto que el usuario escribe en la guía para preparar planchas se guarda únicamente en su dispositivo y no se envía a ningún servidor. La ubicación de las artes liberales en los grados varía según el rito y la liturgia, por lo que el recurso remite a la de la Logia.
+
+⸻
