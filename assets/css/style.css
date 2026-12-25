@@ -455,6 +455,7 @@ h1,h2,h3,h4{
   background:linear-gradient(160deg,var(--rojo),var(--rojo-oscuro));
   border-radius:var(--radio);padding:36px;color:var(--blanco);
 }
+.instruccion-tarjeta:last-child:nth-child(odd){grid-column:1/-1;}
 .instruccion-tarjeta h3{font-size:1.7rem;color:var(--blanco);}
 .instruccion-tarjeta p{font-size:1.15rem;margin:0 0 28px;}
 .instruccion-tarjeta .btn{margin-top:auto;}

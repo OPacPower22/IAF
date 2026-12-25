@@ -1034,3 +1034,23 @@ Estado: Pendiente de validación.
 Observaciones: El texto que el usuario escribe en la guía para preparar planchas se guarda únicamente en su dispositivo y no se envía a ningún servidor. La ubicación de las artes liberales en los grados varía según el rito y la liturgia, por lo que el recurso remite a la de la Logia.
 
 ⸻
+
+MT-0044
+Incorporación de El baile de las máscaras a la sección Instrucción
+
+Se incorporó a la sección Instrucción un quinto recurso didáctico: El baile de las máscaras, juego sobre las falacias. Enseña a reconocer 33, a contestarlas con calma y a no cometerlas, y explica el daño que causan a la dialéctica y a la retórica. Incluye tres debates simulados, diez frases para corregir, una guía de consulta, un repaso espaciado y una competencia por equipos.
+
+La base es la obra Uso de razón. Diccionario de falacias, de Ricardo García Damborenea, complementada con la Enciclopedia de Filosofía de Stanford, el diccionario académico y dos estudios publicados en 2018 y 2019 sobre el efecto de los ataques personales y del lenguaje agresivo. Los textos son resúmenes propios y los ejemplos se redactaron para el recurso.
+
+Las actividades realizadas comprenden:
+
+* Publicación de los archivos cifrados en la carpeta instruccion/m y de su puerta de acceso, con la misma clave de los otros recursos.
+* Incorporación de la quinta tarjeta en instruccion.html y ajuste de la cuadrícula.
+* Enlace desde Los tres caminos.
+* Actualización de README.md.
+
+Estado: Pendiente de validación.
+
+Observaciones: Los ejemplos no tratan de política ni de religión y no describen a ninguna persona ni a ningún hecho de la Logia. La clasificación de las falacias varía según los autores; el recurso sigue los cuatro orígenes que propone la obra de base y divide el cuarto en dos.
+
+⸻

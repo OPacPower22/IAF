@@ -13,7 +13,7 @@ IAF/
 ├── galeria.html            Galería (placeholders, listos para fotos reales)
 ├── biblioteca.html        Landing que enlaza a la Biblioteca Virtual y explica los préstamos internos
 ├── instruccion.html       Sección Instrucción (reservada a miembros)
-├── instruccion/            Puerta con clave y archivos cifrados de El Templo, La cantera, La ruta de los ritos y Los tres caminos
+├── instruccion/            Puerta con clave y archivos cifrados de El Templo, La cantera, La ruta de los ritos, Los tres caminos y El baile de las máscaras
 ├── faq.html                  Preguntas frecuentes
 ├── contacto.html           Contacto + formulario "Solicitar Entrevista"
 ├── assets/css/style.css   Hoja de estilos única (paleta institucional MT-0021, responsiva)
@@ -51,7 +51,7 @@ Edita `assets/js/config.js`:
 
 ## Sección Instrucción
 
-Este repositorio es público, así que `instruccion/t/`, `instruccion/c/` e `instruccion/r/` solo contienen archivos cifrados (AES-256-GCM). `instruccion/entrar.js` los descifra en el navegador con la clave que entrega la Logia. **Nunca suba aquí la clave ni los archivos originales.**
+Este repositorio es público, así que las carpetas de una letra dentro de `instruccion/` (`t`, `c`, `r`, `v` y `m`) solo contienen archivos cifrados (AES-256-GCM). `instruccion/entrar.js` los descifra en el navegador con la clave que entrega la Logia. **Nunca suba aquí la clave ni los archivos originales.**
 
 Los originales están en el repositorio privado del proyecto. Para actualizar el contenido o cambiar la clave se ejecuta allí `publicar/cifrar.py`, que vuelve a generar estas carpetas. Para probarla localmente hace falta el servidor simple: abierta como archivo suelto no funciona.
 
