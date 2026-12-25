@@ -1054,3 +1054,23 @@ Estado: Pendiente de validación.
 Observaciones: Los ejemplos no tratan de política ni de religión y no describen a ninguna persona ni a ningún hecho de la Logia. La clasificación de las falacias varía según los autores; el recurso sigue los cuatro orígenes que propone la obra de base y divide el cuarto en dos.
 
 ⸻
+
+MT-0045
+Incorporación de El campo de los linderos a la sección Instrucción
+
+Se incorporó a la sección Instrucción un sexto recurso didáctico: El campo de los linderos, juego sobre los veinticinco Landmarks de Albert Mackey. Los analiza desde una perspectiva filosófica y los compara con los Antiguos Deberes, el poema Regius, los estatutos de Ratisbona y Estrasburgo, los Deberes y Reglamentos de 1723 y el comentario de Albert Pike. Incluye preguntas sobre los documentos, casos para reconocer cada lindero, una mesa de comparación, cinco dilemas sin respuesta única, un ejercicio para que cada hermano forme su propia lista, un repaso espaciado y una competencia por equipos.
+
+Las fuentes son los textos de los documentos citados, consultados en transcripciones publicadas, además de estudios de Roscoe Pound e Iván Herrera Michel. Los textos son resúmenes propios en español actual.
+
+Las actividades realizadas comprenden:
+
+* Publicación de los archivos cifrados en la carpeta instruccion/l y de su puerta de acceso, con la misma clave de los otros recursos.
+* Incorporación de la sexta tarjeta en instruccion.html.
+* Enlaces desde La ruta de los ritos y El baile de las máscaras.
+* Actualización de README.md.
+
+Estado: Pendiente de validación.
+
+Observaciones: Albert Pike no dejó una lista propia de veinticinco Landmarks; examinó la de Mackey. El grado de cercanía entre cada Landmark y los documentos antiguos es una lectura elaborada para el recurso y no prueba que uno derive del otro. Los estatutos alemanes no forman parte de los Antiguos Deberes ingleses. El recurso no sustituye la legislación de la Gran Logia. La lista que forma cada usuario se guarda únicamente en su dispositivo.
+
+⸻
